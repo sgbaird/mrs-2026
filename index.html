@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic Materials Research · MRS Fall 2026</title>
+<meta name="description" content="Links from Sterling Baird's MRS Fall 2026 talk MT03.02.02: videos, projects and code.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root { --bg:#F6F7F9; --card:#FFFFFF; --fg:#16181D; --muted:#5B6270; --line:#E2E5EA; --accent:#1F5FBF; --chip:#E8EFFB;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#111317; --card:#1A1D23; --fg:#ECEEF2; --muted:#A3AAB6; --line:#2A2F37; --accent:#7FB0FF; --chip:#1F2A3D; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#111317; --card:#1A1D23; --fg:#ECEEF2; --muted:#A3AAB6; --line:#2A2F37; --accent:#7FB0FF; --chip:#1F2A3D; color-scheme:dark }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:var(--body); font-size:16px; line-height:1.45; padding:20px 16px 48px; }
+main { max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:26px; }
+header h1 { font-family:var(--display); font-size:1.65rem; line-height:1.15; margin:0 0 6px; text-wrap:balance; }
+header p { margin:0; color:var(--muted); }
+h2 { font-family:var(--display); font-size:1.1rem; margin:0 0 10px; }
+ul { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+a.row { display:flex; flex-direction:column; gap:2px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+a.row:hover { border-color:var(--accent); }
+a.row:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.t { font-weight:600; color:var(--accent); }
+.d { color:var(--muted); font-size:.92rem; }
+footer { color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Agentic Materials Research in the Era of AI</h1>
+  <p>Sterling Baird, BYU · MRS Fall Meeting 2026, MT03.02.02 · Nov 30, Hynes 303</p>
+</header>
+
+<section><h2>Watch</h2><ul>
+  <li><a class="row" href="https://youtu.be/dIJwT7zJLyw"><span class="t">The full talk (longer version)</span><span class="d">Agentic lifestyles in the age of AI: human connection, visibility, transparency, provenance</span></a></li>
+  <li><a class="row" href="https://www.youtube.com/playlist?list=PLexJCZ8ov5LY"><span class="t">Every agent-session clip</span><span class="d">Playlist: Agentic Lifestyles in the Lab</span></a></li>
+  <li><a class="row" href="https://youtu.be/Id3V3vTi34U"><span class="t">The alloy loop</span><span class="d">974 agent sessions on eight stages, Feb–Nov 2026</span></a></li>
+  <li><a class="row" href="https://youtu.be/E9uVvFo_AvQ"><span class="t">6,020 agent sessions in 18 months</span><span class="d">The census, week by week</span></a></li>
+  <li><a class="row" href="https://youtu.be/y2H5e0V5TC0"><span class="t">How a lab agent session works</span><span class="d">From a comment to a pull request</span></a></li>
+  <li><a class="row" href="https://youtu.be/OExTmSPncQ8"><span class="t">8 g of aluminum powder from a phone comment</span><span class="d">The powder doser, run by an agent</span></a></li>
+  <li><a class="row" href="https://youtu.be/f8D0J0-UPLs"><span class="t">Ronnie Guymon: learning, testing and asking well with agents</span><span class="d">A student's view</span></a></li>
+  <li><a class="row" href="https://youtu.be/-TYKu-9WcVo"><span class="t">The vertical cloud lab in a minute</span><span class="d">3-D overview</span></a></li>
+  <li><a class="row" href="https://youtu.be/RCcNL1mthBE"><span class="t">Floor space</span><span class="d">Four labs, the same equipment, the same capacity</span></a></li>
+  <li><a class="row" href="https://youtu.be/X_4BOucR8GU"><span class="t">Desktop LPBF machine: the build</span><span class="d">CAD animation, version 4</span></a></li>
+  <li><a class="row" href="https://youtu.be/iP7FLfve1CI"><span class="t">Teleoperated print removal</span><span class="d">Robot arm, first attempt</span></a></li>
+  <li><a class="row" href="https://www.youtube.com/@BYUVerticalCloudLab"><span class="t">BYU Vertical Cloud Lab on YouTube</span><span class="d">All the lab's videos</span></a></li>
+</ul></section>
+
+<section><h2>Projects and code</h2><ul>
+  <li><a class="row" href="https://vertical-cloud-lab.github.io/powder-doser/"><span class="t">The powder doser</span><span class="d">Project page</span></a></li>
+  <li><a class="row" href="https://github.com/vertical-cloud-lab/digital-alloy-lab"><span class="t">Digital alloy lab</span><span class="d">AI-guided Al alloy design for LPBF: CALPHAD, atomization, printing</span></a></li>
+  <li><a class="row" href="https://github.com/vertical-cloud-lab/byu-vcl"><span class="t">Vertical Cloud Lab @ BYU</span><span class="d">The lab's main repository, with its agent threads</span></a></li>
+  <li><a class="row" href="https://github.com/vertical-cloud-lab/robot-arms"><span class="t">Robot arms</span><span class="d">The PiPER cell, wrist cameras and mounts</span></a></li>
+  <li><a class="row" href="https://github.com/vertical-cloud-lab"><span class="t">All of the lab's open repositories</span><span class="d">github.com/vertical-cloud-lab</span></a></li>
+</ul></section>
+
+<footer>Vertical Cloud Lab, Brigham Young University</footer>
+</main>
+</body>
+</html>
