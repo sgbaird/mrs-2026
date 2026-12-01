@@ -33,6 +33,19 @@ a.card img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; bac
 .d { color:var(--muted); font-size:.92rem; }
 a.row { display:flex; justify-content:center; text-decoration:none; color:var(--fg); font-weight:600; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 16px; }
 a.row:hover { border-color:var(--accent); }
+
+.video { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+.frame { position:relative; aspect-ratio:16/9; background:#000; }
+.frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.vbody { padding:12px 16px 14px; display:flex; flex-direction:column; gap:2px; }
+.chapters { list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; }
+.ch { display:grid; grid-template-columns:3.2em 1fr; gap:10px; padding:8px 0; border-top:1px solid var(--line); }
+.ts { font-variant-numeric:tabular-nums; font-weight:600; color:var(--accent); text-decoration:none; }
+.ct { font-weight:500; }
+.ln { list-style:none; margin:4px 0 0; padding:0; display:flex; flex-direction:column; gap:3px; font-size:.9rem; }
+.ln a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px; }
+.ln a::before { content:"↗ "; text-decoration:none; display:inline-block; margin-right:2px; }
+h2.sec { font-family:var(--display); font-size:1.1rem; margin:10px 0 0; }
 footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:8px; }
 </style>
 </head>
@@ -52,6 +65,32 @@ footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:8px
   </nav>
 </header>
 
+
+<section class="video" aria-label="Talk recording">
+  <div class="frame"><iframe id="yt" src="https://www.youtube-nocookie.com/embed/dIJwT7zJLyw?enablejsapi=1&amp;rel=0" title="Agentic lifestyles in the age of AI (short version of the talk)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="vbody">
+    <span class="t">The short version of this talk (16 min)</span>
+    <span class="d">Chapters, and the threads and pages behind each one. Tap a time to jump there.</span>
+    <ol class="chapters">
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=0" data-t="0">0:00</a><div><span class="ct">Elder Gong on “AI vampires”</span><ul class="ln"><li><a href="https://speeches.byu.edu/talks/gerrit-w-gong/becoming-byu-in-an-age-of-artificial-intelligence/">Elder Gerrit W. Gong, Becoming BYU in an Age of Artificial Intelligence (Aug 24, 2026)</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=125" data-t="125">2:05</a><div><span class="ct">Thousands of agent sessions, most of them public at birth</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/powder-doser/pull/166#issuecomment-5900407034">One of them: an agent&#x27;s run on the powder doser, prompt and logs included</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=187" data-t="187">3:07</a><div><span class="ct">Four principles: human connection, visibility, transparency, provenance</span></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=206" data-t="206">3:26</a><div><span class="ct">Provenance and the sneeze test</span></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=265" data-t="265">4:25</a><div><span class="ct">AI for human connection</span></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=325" data-t="325">5:25</a><div><span class="ct">Visibility and transparency: the prompts, too</span></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=383" data-t="383">6:23</a><div><span class="ct">A short history: from line completions to cloud agents</span><ul class="ln"><li><a href="https://github.com/AccelerationConsortium/ac-dev-lab/pull/265">An early cloud-agent session (May 2025): issue → pull request</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=507" data-t="507">8:27</a><div><span class="ct">Multi-agent work in our lab: the powder doser</span><ul class="ln"><li><a href="https://vertical-cloud-lab.github.io/powder-doser/">Powder doser project page</a></li><li><a href="https://github.com/vertical-cloud-lab/powder-doser">powder-doser repository</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=603" data-t="603">10:03</a><div><span class="ct">“Dispense 8 g”: the doser corrects a clog on its own</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/powder-doser/pull/166#issuecomment-5900407034">The session thread</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=645" data-t="645">10:45</a><div><span class="ct">Generative CAD has come a long way</span></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=695" data-t="695">11:35</a><div><span class="ct">A camera mount from one prompt</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/byu-vcl/tree/f910ed5/docs/media/camera-mounts">The camera mounts, with real frames from their cameras</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=725" data-t="725">12:05</a><div><span class="ct">A robot-arm wrist camera, in two shots</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/robot-arms/pull/10">PiPER wrist camera mount (pull request)</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=777" data-t="777">12:57</a><div><span class="ct">Whole systems: the vertical cloud lab</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/byu-vcl">byu-vcl repository</a></li><li><a href="https://youtu.be/-TYKu-9WcVo">The vertical cloud lab in a minute (3-D overview)</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=843" data-t="843">14:03</a><div><span class="ct">Provenance in practice: an agent&#x27;s post-mortem from our videos and transcripts</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/219#issuecomment-6485744205">The post-mortem thread</a></li></ul></div></li>
+<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=925" data-t="925">15:25</a><div><span class="ct">Your turn: the four principles in your own work</span></div></li>
+    </ol>
+  </div>
+</section>
+<h2 class="sec">Projects and code</h2>
 <a class="card" href="https://vertical-cloud-lab.github.io/powder-doser/">
   <img src="img/doser.jpg" alt="The powder doser: an auger doser above a beaker on an analytical balance" style="object-position:50% 30%" loading="lazy">
   <div class="body"><span class="t">The powder doser</span><span class="d">Open-hardware auger doser for metal powders · project page</span></div>
@@ -80,5 +119,14 @@ footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:8px
 
 <footer>Vertical Cloud Lab · Brigham Young University</footer>
 </main>
+<script>
+document.querySelectorAll(".ts").forEach(a => a.addEventListener("click", e => {
+  const f = document.getElementById("yt"); if (!f || !f.contentWindow) return;
+  e.preventDefault();
+  const t = +a.dataset.t, send = (func, args) => f.contentWindow.postMessage(JSON.stringify({event:"command", func, args}), "*");
+  send("seekTo", [t, true]); send("playVideo", []);
+  f.scrollIntoView({behavior:"smooth", block:"center"});
+}));
+</script>
 </body>
 </html>
