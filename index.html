@@ -35,7 +35,10 @@ a.row { display:flex; justify-content:center; text-decoration:none; color:var(--
 a.row:hover { border-color:var(--accent); }
 
 .video { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
-.frame { position:relative; aspect-ratio:16/9; background:#000; }
+.frame { position:relative; aspect-ratio:16/9; background:#fff; }
+.frame img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.soon { position:absolute; left:12px; bottom:12px; background:rgba(20,22,26,.78); color:#fff; font-weight:600; font-size:.85rem; padding:5px 12px; border-radius:999px; }
+.ts:not([href]) { color:var(--muted); }
 .frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
 .vbody { padding:12px 16px 14px; display:flex; flex-direction:column; gap:2px; }
 .chapters { list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; }
@@ -67,26 +70,45 @@ footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:8px
 
 
 <section class="video" aria-label="Talk recording">
-  <div class="frame"><iframe id="yt" src="https://www.youtube-nocookie.com/embed/dIJwT7zJLyw?enablejsapi=1&amp;rel=0" title="Agentic lifestyles in the age of AI (short version of the talk)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div class="frame" id="frame"><img src="img/recording.jpg" alt="Title slide of the recorded talk"><span class="soon">Recording coming soon</span></div>
   <div class="vbody">
-    <span class="t">The short version of this talk (16 min)</span>
-    <span class="d">Chapters, and the threads and pages behind each one. Tap a time to jump there.</span>
+    <span class="t">The recorded talk (44 min)</span>
+    <span class="d">Chapters, and the threads and pages behind each one.<span class="tap" hidden> Tap a time to jump there.</span></span>
     <ol class="chapters">
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=0" data-t="0">0:00</a><div><span class="ct">Elder Gong on “AI vampires”</span><ul class="ln"><li><a href="https://speeches.byu.edu/talks/gerrit-w-gong/becoming-byu-in-an-age-of-artificial-intelligence/">Elder Gerrit W. Gong, Becoming BYU in an Age of Artificial Intelligence (Aug 24, 2026)</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=125" data-t="125">2:05</a><div><span class="ct">Thousands of agent sessions, most of them public at birth</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/powder-doser/pull/166#issuecomment-5900407034">One of them: an agent&#x27;s run on the powder doser, prompt and logs included</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=187" data-t="187">3:07</a><div><span class="ct">Four principles: human connection, visibility, transparency, provenance</span></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=206" data-t="206">3:26</a><div><span class="ct">Provenance and the sneeze test</span></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=265" data-t="265">4:25</a><div><span class="ct">AI for human connection</span></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=325" data-t="325">5:25</a><div><span class="ct">Visibility and transparency: the prompts, too</span></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=383" data-t="383">6:23</a><div><span class="ct">A short history: from line completions to cloud agents</span><ul class="ln"><li><a href="https://github.com/AccelerationConsortium/ac-dev-lab/pull/265">An early cloud-agent session (May 2025): issue → pull request</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=507" data-t="507">8:27</a><div><span class="ct">Multi-agent work in our lab: the powder doser</span><ul class="ln"><li><a href="https://vertical-cloud-lab.github.io/powder-doser/">Powder doser project page</a></li><li><a href="https://github.com/vertical-cloud-lab/powder-doser">powder-doser repository</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=603" data-t="603">10:03</a><div><span class="ct">“Dispense 8 g”: the doser corrects a clog on its own</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/powder-doser/pull/166#issuecomment-5900407034">The session thread</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=645" data-t="645">10:45</a><div><span class="ct">Generative CAD has come a long way</span></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=695" data-t="695">11:35</a><div><span class="ct">A camera mount from one prompt</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/byu-vcl/tree/f910ed5/docs/media/camera-mounts">The camera mounts, with real frames from their cameras</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=725" data-t="725">12:05</a><div><span class="ct">A robot-arm wrist camera, in two shots</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/robot-arms/pull/10">PiPER wrist camera mount (pull request)</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=777" data-t="777">12:57</a><div><span class="ct">Whole systems: the vertical cloud lab</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/byu-vcl">byu-vcl repository</a></li><li><a href="https://youtu.be/-TYKu-9WcVo">The vertical cloud lab in a minute (3-D overview)</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=843" data-t="843">14:03</a><div><span class="ct">Provenance in practice: an agent&#x27;s post-mortem from our videos and transcripts</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/219#issuecomment-6485744205">The post-mortem thread</a></li></ul></div></li>
-<li class="ch"><a class="ts" href="https://youtu.be/dIJwT7zJLyw?t=925" data-t="925">15:25</a><div><span class="ct">Your turn: the four principles in your own work</span></div></li>
+<li class="ch"><a class="ts" data-t="0">0:00</a><div><span class="ct">Introduction: agentic lifestyles in the era of AI</span></div></li>
+<li class="ch"><a class="ts" data-t="15">0:15</a><div><span class="ct">Elder Gerrit W. Gong: “Do you know what an AI vampire is?”</span><ul class="ln"><li><a href="https://speeches.byu.edu/talks/gerrit-w-gong/becoming-byu-in-an-age-of-artificial-intelligence/">Becoming BYU in an Age of Artificial Intelligence (Aug 2026)</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="78">1:18</a><div><span class="ct">6,000 agent sessions in 18 months, 3,300 public at birth</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab">The lab&#x27;s open repositories, where the sessions live</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="131">2:11</a><div><span class="ct">Four principles: human connection, visibility, transparency, provenance</span></div></li>
+<li class="ch"><a class="ts" data-t="146">2:26</a><div><span class="ct">What provenance means: the “sneeze test”</span></div></li>
+<li class="ch"><a class="ts" data-t="193">3:13</a><div><span class="ct">From line completions to cloud agents, 2021 to 2026</span><ul class="ln"><li><a href="https://github.com/AccelerationConsortium/ac-dev-lab/pull/265">An early cloud-agent session (May 2025)</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="278">4:38</a><div><span class="ct">Why metal 3D printing: NASA&#x27;s first flown printed part</span></div></li>
+<li class="ch"><a class="ts" data-t="337">5:37</a><div><span class="ct">Laser powder bed fusion</span></div></li>
+<li class="ch"><a class="ts" data-t="379">6:19</a><div><span class="ct">Printed aluminum in aerospace, and its critical minerals</span></div></li>
+<li class="ch"><a class="ts" data-t="437">7:17</a><div><span class="ct">Aluminum alloys, import reliance and our search space</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab">Digital alloy lab</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="523">8:43</a><div><span class="ct">Making powder: gas atomization vs. ultrasonic atomization</span></div></li>
+<li class="ch"><a class="ts" data-t="616">10:16</a><div><span class="ct">Melting and atomizing aluminum</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/159">Atomizer runs for testing repeatability</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="666">11:06</a><div><span class="ct">The powder up close, and nickel aluminum bronze</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/225">NAB particle size and shape from SEM</a></li><li><a href="https://github.com/vertical-cloud-lab/caliber/issues/27">NAB EDS analysis</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="742">12:22</a><div><span class="ct">Charge cups: machining, filling, plugging</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/250">Alternatives to machining cups and plugs</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="816">13:36</a><div><span class="ct">A generatively prototyped powder doser</span><ul class="ln"><li><a href="https://vertical-cloud-lab.github.io/powder-doser/">Powder doser project page</a></li><li><a href="https://github.com/vertical-cloud-lab/powder-doser">powder-doser repository</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="885">14:45</a><div><span class="ct">“Claude, dispense 8 g”: an agent works through two errors</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/powder-doser/pull/166#issuecomment-5919458255">The session thread</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1028">17:08</a><div><span class="ct">Bulk, trickle, taps</span></div></li>
+<li class="ch"><a class="ts" data-t="1055">17:35</a><div><span class="ct">A one-shot camera mount for the OT-2</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/byu-vcl/pull/234">OT-2 lid camera mount (pull request)</a></li><li><a href="https://github.com/vertical-cloud-lab/byu-vcl/tree/f910ed5/docs/media/camera-mounts">The mounts, with real frames from their cameras</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1094">18:14</a><div><span class="ct">Robot-arm wrist cameras and a digital twin</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/robot-arms/pull/10">PiPER wrist camera mount (pull request)</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1184">19:44</a><div><span class="ct">Teleoperated print removal</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/robot-arms">robot-arms repository</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1212">20:12</a><div><span class="ct">An agent-designed desktop LPBF machine</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/260">The design thread</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1480">24:40</a><div><span class="ct">Checking the design: FEA, CFD, DEM, optics, melt pool, laser safety</span><ul class="ln"><li>Simulation pull requests: <a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/pull/266">266</a>, <a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/pull/281">281</a>, <a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/pull/294">294</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1643">27:23</a><div><span class="ct">Floor space: conventional, automated and vertical labs</span></div></li>
+<li class="ch"><a class="ts" data-t="1784">29:44</a><div><span class="ct">The vertical lab in operation</span><ul class="ln"><li><a href="https://youtu.be/YWbplBXPC84">Full walk-through of the vertical lab</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1904">31:44</a><div><span class="ct">Inside the vertical lab, station by station</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/byu-vcl">byu-vcl repository</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="1994">33:14</a><div><span class="ct">6,000 sessions, FAIR at birth</span></div></li>
+<li class="ch"><a class="ts" data-t="2039">33:59</a><div><span class="ct">How a lab agent session works</span></div></li>
+<li class="ch"><a class="ts" data-t="2092">34:52</a><div><span class="ct">50 literature searches to Pareto fronts</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/50">Identify the Pareto front of AM Al alloys</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="2146">35:46</a><div><span class="ct">One sentence, 173,000 runs on BYU&#x27;s supercomputer</span><ul class="ln"><li><a href="https://github.com/sparks-baird/matsci-opt-benchmarks/pull/61#issuecomment-5851612536">The campaign thread</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="2172">36:12</a><div><span class="ct">Gage Erickson, and an agent&#x27;s post-mortem of an atomizer run</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/digital-alloy-lab/issues/219#issuecomment-6485744205">The post-mortem</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="2307">38:27</a><div><span class="ct">Ronnie Guymon: learning with agents, and quantitative EDS</span><ul class="ln"><li><a href="https://github.com/vertical-cloud-lab/caliber">CALIBER</a></li><li><a href="https://github.com/vertical-cloud-lab/caliber/pull/11#issuecomment-5498024364">Ronnie&#x27;s session</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="2485">41:25</a><div><span class="ct">Prompting matters: a stick figure vs. a CAD render</span></div></li>
+<li class="ch"><a class="ts" data-t="2554">42:34</a><div><span class="ct">Taylor Sparks&#x27;s tutorial: your GitHub repo as a research robot</span><ul class="ln"><li><a href="https://www.youtube.com/watch?v=U5sB19DLnOk">The tutorial</a></li></ul></div></li>
+<li class="ch"><a class="ts" data-t="2621">43:41</a><div><span class="ct">How can you use AI to enhance human connection?</span></div></li>
     </ol>
   </div>
 </section>
@@ -120,13 +142,22 @@ footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:8px
 <footer>Vertical Cloud Lab · Brigham Young University</footer>
 </main>
 <script>
-document.querySelectorAll(".ts").forEach(a => a.addEventListener("click", e => {
-  const f = document.getElementById("yt"); if (!f || !f.contentWindow) return;
-  e.preventDefault();
-  const t = +a.dataset.t, send = (func, args) => f.contentWindow.postMessage(JSON.stringify({event:"command", func, args}), "*");
-  send("seekTo", [t, true]); send("playVideo", []);
-  f.scrollIntoView({behavior:"smooth", block:"center"});
-}));
+// Set VIDEO to the new recording's YouTube ID; until then the poster shows and the times are plain text.
+const VIDEO = "";
+if (VIDEO) {
+  document.getElementById("frame").innerHTML = `<iframe id="yt" src="https://www.youtube-nocookie.com/embed/${VIDEO}?enablejsapi=1&rel=0" title="The recorded talk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+  document.querySelector(".tap").hidden = false;
+  document.querySelectorAll(".ts").forEach(a => {
+    a.href = `https://youtu.be/${VIDEO}?t=${a.dataset.t}`;
+    a.addEventListener("click", e => {
+      const f = document.getElementById("yt"); if (!f || !f.contentWindow) return;
+      e.preventDefault();
+      const send = (func, args) => f.contentWindow.postMessage(JSON.stringify({event: "command", func, args}), "*");
+      send("seekTo", [+a.dataset.t, true]); send("playVideo", []);
+      f.scrollIntoView({behavior: "smooth", block: "center"});
+    });
+  });
+}
 </script>
 </body>
 </html>
