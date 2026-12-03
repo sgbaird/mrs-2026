@@ -95,4 +95,4 @@ Commits: [`84cffb3`](https://github.com/sgbaird/mrs-2026/commit/84cffb3) header 
 
 > **Claude:** The desktop LPBF card and its chapter now link to the 40-minute planning study (round 10, [s2SrsYvCxkE](https://www.youtube.com/watch?v=s2SrsYvCxkE)), in which two mobile robot arms build the machine. The vertical lab card and its chapter link to the latest start-to-finish design study (round 19, 1 h 33 min, [IGm5YZ55c0I](https://www.youtube.com/watch?v=IGm5YZ55c0I)). The digital alloy lab and robot-arms have no project pages yet, so their cards still go to the repositories. This file records how the page was made, and the page footer links to it.
 
-Commit: the one that adds this file.
+Commit: [`1c344b8`](https://github.com/sgbaird/mrs-2026/commit/1c344b8) LPBF and vertical-lab cards link the long-form videos; this file
