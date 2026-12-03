@@ -115,4 +115,4 @@ Claude opened caliber issue 42 with an `@claude` ping. That run built the page i
 
 > **Claude:** The CALIBER card and the CALIBER link under "Students working with agents" now go to vertical-cloud-lab.github.io/caliber/ instead of the repository.
 
-Commit: the one that adds this section.
+Commit: [`cf618f4`](https://github.com/sgbaird/mrs-2026/commit/cf618f4) CALIBER links go to its project page
