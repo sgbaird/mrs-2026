@@ -106,3 +106,13 @@ The digital alloy lab, robot-arms and byu-vcl project pages went live on GitHub 
 > **Claude:** The digital alloy lab and robot arms cards and chapter links, and the vertical lab chapter, now go to the lab's new project pages at vertical-cloud-lab.github.io instead of the GitHub repositories.
 
 Commit: [`5b61904`](https://github.com/sgbaird/mrs-2026/commit/5b61904) links go to the project pages
+
+## 11. The CALIBER project page (Dec 3, same session)
+
+> **Sterling:** Also open up an issue and PR combo for a project page for caliber, and get everything wired up to get that ready
+
+Claude opened caliber issue 42 with an `@claude` ping. That run built the page in caliber PR 43, and Sterling turned on GitHub Pages for it.
+
+> **Claude:** The CALIBER card and the CALIBER link under "Students working with agents" now go to vertical-cloud-lab.github.io/caliber/ instead of the repository.
+
+Commit: the one that adds this section.
