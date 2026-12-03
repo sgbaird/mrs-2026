@@ -105,4 +105,4 @@ The digital alloy lab, robot-arms and byu-vcl project pages went live on GitHub 
 
 > **Claude:** The digital alloy lab and robot arms cards and chapter links, and the vertical lab chapter, now go to the lab's new project pages at vertical-cloud-lab.github.io instead of the GitHub repositories.
 
-Commit: the one that adds this section.
+Commit: [`5b61904`](https://github.com/sgbaird/mrs-2026/commit/5b61904) links go to the project pages
