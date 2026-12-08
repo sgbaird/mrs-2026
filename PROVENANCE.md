@@ -123,4 +123,4 @@ Commit: [`cf618f4`](https://github.com/sgbaird/mrs-2026/commit/cf618f4) CALIBER 
 
 > **Claude:** The vertical lab card and chapter now link to round 21 of the start-to-finish design study ([x6InOLb7cOE](https://www.youtube.com/watch?v=x6InOLb7cOE), 1 h 38 min, public, posted Dec 6), which replaces round 19.
 
-Commit: the one that adds this section.
+Commit: [`164b1ad`](https://github.com/sgbaird/mrs-2026/commit/164b1ad) round 21 replaces round 19
