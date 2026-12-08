@@ -116,3 +116,11 @@ Claude opened caliber issue 42 with an `@claude` ping. That run built the page i
 > **Claude:** The CALIBER card and the CALIBER link under "Students working with agents" now go to vertical-cloud-lab.github.io/caliber/ instead of the repository.
 
 Commit: [`cf618f4`](https://github.com/sgbaird/mrs-2026/commit/cf618f4) CALIBER links go to its project page
+
+## 12. The newer vertical lab video (Dec 7)
+
+> **Sterling:** … Use the round 21
+
+> **Claude:** The vertical lab card and chapter now link to round 21 of the start-to-finish design study ([x6InOLb7cOE](https://www.youtube.com/watch?v=x6InOLb7cOE), 1 h 38 min, public, posted Dec 6), which replaces round 19.
+
+Commit: the one that adds this section.
